@@ -1,5 +1,7 @@
 # SERA — Desktop AI Agent
 
+> **Write-up:** [Building SERA: a voice-first Windows desktop agent](WRITEUP.md)
+
 SERA (**S**emantic **E**xecution & **R**untime **A**ssistant) is a next-generation, voice-first Windows desktop AI agent engineered for low-latency voice interaction, multimodal screen perception, bounded multi-step computer automation, and role-based model routing.
 
 ---
