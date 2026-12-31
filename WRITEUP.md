@@ -1,17 +1,4 @@
-# miss-lucy application packet: SERA write-up
-
-Prepared 31 December 2026. Status: draft only, not published and not submitted.
-
-Proof links to use after publishing this write-up:
-- Write-up: PUBLISHED_URL_TO_ADD
-- Public repo: https://github.com/KESHAVAPANDI/SERA-Desktop-Agent
-- GitHub: https://github.com/KESHAVAPANDI
-- Portfolio: https://keshavapandi-portfolio-site.netlify.app
-- LinkedIn: https://www.linkedin.com/in/keshava-pandi-a-s-a30108377
-
-## Publish-ready write-up
-
-# Building SERA: a voice-first Windows desktop AI agent
+# Building SERA: a voice-first Windows desktop agent
 
 I built SERA, short for Semantic Execution and Runtime Assistant, to explore a practical question: can an AI agent listen, understand what is on a Windows desktop, take a small number of bounded actions, and verify the result instead of blindly clicking around?
 
@@ -113,45 +100,3 @@ Code: https://github.com/KESHAVAPANDI/SERA-Desktop-Agent
 
 Portfolio: https://keshavapandi-portfolio-site.netlify.app
 
-## Short application answers for miss-lucy
-
-Public repo personally built:
-https://github.com/KESHAVAPANDI/SERA-Desktop-Agent
-
-Published write-up:
-PUBLISHED_URL_TO_ADD
-
-SDKs, APIs, and frameworks used hands-on:
-Python, Groq API, Mistral API including Codestral, OCR and Embed, Google Gemini API, OpenRouter fallback routing, NVIDIA Canary-Qwen 2.5B STT, Faster-Whisper, Fish Audio S2.1 streaming TTS, Windows UI Automation with `uiautomation` and `pywin32`, WebSocket and HTTP gateway patterns.
-
-Hardest agent problem solved:
-Safe desktop automation without hallucinated control. I used native Windows accessibility data, confidence-based target resolution, observe-act-verify loops, five-step and timeout limits, isolated risky input paths, explicit runtime states, and role-based model routing with health cooldowns so provider failures do not break the whole agent.
-
-## Tailored resume top-links plan
-
-Do not replace the canonical resume everywhere. Create one miss-lucy tailored copy only after the write-up is published.
-
-Suggested file name:
-Keshava-Pandi-AS-Resume-miss-lucy-2026-12-31.pdf
-
-Top of page 1, directly under name and title, add one compact proof block:
-
-Public proof: SERA desktop agent repo https://github.com/KESHAVAPANDI/SERA-Desktop-Agent | Write-up PUBLISHED_URL_TO_ADD | Portfolio https://keshavapandi-portfolio-site.netlify.app
-
-Then add a short project bullet near the top, before internships if space allows:
-
-SERA Desktop AI Agent: Built a voice-first Windows agent in Python with Groq, Mistral, Gemini and OpenRouter role routing, NVIDIA Canary-Qwen and Faster-Whisper STT, Fish Audio streaming TTS, native Windows UI Automation, observe-act-verify execution, five-step safety limits, and 89 passing tests reported in the public repo.
-
-Checks before submit:
-- Published write-up URL opens publicly without login.
-- Repo link opens publicly.
-- Resume top block contains both repo and write-up links.
-- LinkedIn mandatory answers can truthfully be Yes for repo and video or blog at top of resume.
-- No claim of OpenAI Agents SDK, Anthropic SDK, LangGraph, CrewAI, Google ADK, or Vercel AI SDK unless separately evidenced.
-- Keep CGPA 8.4, B.Tech AI and Data Science 2022 to 2026, expected CTC 6 LPA, Bengaluru relocation Yes.
-
-## Publishing options, no action taken
-
-Best low-friction options: GitHub repo docs page or README-linked write-up, LinkedIn article or post, Medium, Dev.to, Hashnode, or portfolio blog page. For miss-lucy, a public URL is the key requirement. GitHub is fastest and keeps proof beside code. LinkedIn is also strong because the application is on LinkedIn.
-
-Recommendation: publish on LinkedIn as an article or post and also add the same link near the top of the SERA README later if approved. Do not publish until Keshav approves exact platform and final text.
